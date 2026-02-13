@@ -1,0 +1,17 @@
+# To-Do List Application Requirements
+# This application uses only Python standard library modules
+# No external packages are required!
+
+# Python 3.6 or higher is required
+# Built-in modules used:
+# - tkinter (for GUI)
+# - json (for data storage)
+# - datetime (for timestamps)
+# - os (for file operations)
+# - typing (for type hints)
+
+# Note: On some systems, Tkinter may need to be installed separately:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install python3-tkinter
+# macOS: Included with Python
+# Windows: Included with Python
